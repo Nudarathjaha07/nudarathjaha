@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Python Programs Showcase</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero" aria-label="Python programs overview">
+        <div class="hero__inner">
+          <p class="eyebrow">Python Programs Showcase</p>
+          <h1>Interactive Python Logic Builder</h1>
+          <p class="hero__intro">
+            Browse ten beginner-friendly Python programs, copy their code instantly,
+            and run them inline with custom input values.
+          </p>
+          <label class="search-bar" for="search-input">
+            <span>Search programs</span>
+            <input id="search-input" type="text" placeholder="Find a program by title or concept" />
+          </label>
+        </div>
+      </section>
+
+      <section id="programs-grid" class="programs-grid" aria-label="Python programs"></section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-python.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/pyodide/v0.26.2/full/pyodide.js"></script>
+    <script src="programs.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
