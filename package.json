@@ -1,0 +1,25 @@
+{
+  "name": "crt",
+  "version": "1.0.0",
+  "description": "A polished single-page portfolio-style website that displays ten beginner-friendly Python programs.",
+  "main": "programs.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nudarathjaha07/nudarathjaha.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nudarathjaha07/nudarathjaha/issues"
+  },
+  "homepage": "https://github.com/Nudarathjaha07/nudarathjaha#readme"
+}
